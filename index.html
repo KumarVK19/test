@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title></title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Web page</title>
+        <link rel="stylesheet" href="../MDB/css/bootstrap.css">
+        <link rel="stylesheet" href="../Fontawesome/FA/css/all.css">
+        <link rel="stylesheet" href="../MDB/css/mdb.css">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <!--Navigation-->
+        <nav class="navbar navbar-expand-md white">
+            <div class="container-fluid">
+                <a href="" class="nav-brand">
+                    <i class="fa fa-snowflake pr-2"></i>
+                    JSipders
+                </a>
+                <button class="navbar-toggler" type="button" data-target="#navbar" data-toggle="collapse">
+                    <i class="fa fa-bars"></i>
+                </button>
+                <div class="navbar-collapse collapse" id="navbar">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item active">
+                            <a href="index.html" class="nav-link">
+                                <i class="fa fa-snowflake pr-2 text-muted"></i>
+                                Dashboard
+                            </a>
+                        </li>
+                        <li class="nav-item active">
+                            <a href="task.html" class="nav-link">
+                                <i class="fa fa-snowflake pr-2 text-muted"></i>
+                                Task
+                            </a>
+                        </li>
+                        <li class="nav-item active">
+                            <a href="categories.html" class="nav-link">
+                                <i class="fa fa-snowflake pr-2 text-muted"></i>
+                                Categories
+                            </a>
+                        </li>
+                        <li class="nav-item active">
+                            <a href="employee.html" class="nav-link">
+                                <i class="fa fa-snowflake pr-2 text-muted"></i>
+                                Employee
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="dropdown mr-auto">
+                        <button class="btn dropdown-toggle text-light" data-toggle="dropdown">Social Media</button>
+                        <div class="dropdown-menu">
+                            <a href="" class="dropdown-item"><i class="fa-brands fa-whatsapp pr-2"></i>What'sApp</a>
+                            <a href="" class="dropdown-item"><i class="fa-brands fa-facebook pr-2"></i>Facebook</a>
+                            <a href="" class="dropdown-item"><i class="fa-brands fa-instagram pr-2"></i>Instagram</a>
+                            <a href="" class="dropdown-item"><i class="fa-brands fa-github pr-2"></i>GitHub</a>
+                            <div class="dropdown-driver">
+                                <a href="" class="dropdown-item"><i class="fa-brands fa-discord pr-2"></i>Discord</a>
+                            </div>
+                        </div>
+                    </div>
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a href="" class="nav-link mr-auto"><i class="fa fa-sign-in-alt pr-2"></i>Kumar</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="" class="nav-link mr-auto"><i class="fa fa-sign-out-alt pr-2"></i>Sign-out</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- Body -->
+        <section>
+            <div class="container-fluid bg-primary text-white">
+                <div class="row">
+                    <div class="col">
+                        <div class="pt-2">
+                            <i class="fa fa-user-circle"></i>
+                            Dashboard
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="p-2">
+            <div class="container-fluid">
+                <div class="row ">
+                    <div class="col-md-4">
+                        <button class="btn-primary col1 btn-block p-3" data-target="#task" data-toggle="modal">
+                            <i class="fa fa-plus pr-2"></i>
+                            Add task
+                        </button>
+                    </div>
+                    <div class="col-md-4">
+                        <button class="btn-primary  bg-col2 btn-block p-3" data-target="#category" data-toggle="modal">
+                            <i class="fa fa-plus pr-2"></i>
+                            Add Categories
+                        </button>
+                    </div>
+                    <div class="col-md-4">
+                        <button class="btn-primary bg-2 btn-block p-3" data-target="#employee" data-toggle="modal">
+                            <i class="fa fa-plus pr-2"></i>
+                            Add Employees
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <div class="container-fluid">
+            <div class="row p-2">
+                <div class="card col-9 ml-4">
+                    <div class="card-header mt-2" style=" height: 70px;">
+                        <h3>
+                            <i class="fa-solid fa-list-check p-2"></i>
+                            current task
+                        </h3>
+                    </div>
+                    <div class="card-body">
+                        <table class="table">
+                            <tr class="  table-primary text-dark" >
+                                <td>S.NO</td>
+                                <td>NAME</td>
+                                <td>EMAIL-ID</td>
+                                <td>P.NO</td>
+                                <td>Location</td>
+                                <td>Current job</td>
+                                <td>Status</td>
+                            </tr>
+                            <tr>
+                                <th>1</th>
+                                <th>Kumar</th>
+                                <th>Kumar@gmail.com</th>
+                                <th>9876543210</th>
+                                <th>Tuticorin</th>
+                                <th>Java Developer</th>
+                                <th>onnum illa</th>
+                            </tr>
+                            <tr>
+                                <th>2</th>
+                                <th>Kumar</th>
+                                <th>Kumar@gmail.com</th>
+                                <th>9876543210</th>
+                                <th>Tuticorin</th>
+                                <th>Java Developer</th>
+                                <th>onnum illa</th>
+                            </tr>
+                            <tr>
+                                <th>3</th>
+                                <th>Kumar</th>
+                                <th>Kumar@gmail.com</th>
+                                <th>9876543210</th>
+                                <th>Tuticorin</th>
+                                <th>Java Developer</th>
+                                <th>onnum illa</th>
+                            </tr>
+                            <tr>
+                                <th>4</th>
+                                <th>Kumar</th>
+                                <th>Kumar@gmail.com</th>
+                                <th>9876543210</th>
+                                <th>Tuticorin</th>
+                                <th>Java Developer</th>
+                                <th>onnum illa</th>
+                            </tr>
+                            <tr>
+                                <th>5</th>
+                                <th>Kumar</th>
+                                <th>Kumar@gmail.com</th>
+                                <th>9876543210</th>
+                                <th>Tuticorin</th>
+                                <th>Java Developer</th>
+                                <th>onnum illa</th>
+                            </tr>
+                            <tr>
+                                <th>6</th>
+                                <th>Kumar</th>
+                                <th>Kumar@gmail.com</th>
+                                <th>9876543210</th>
+                                <th>Tuticorin</th>
+                                <th>Java Developer</th>
+                                <th>onnum illa</th>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="card lg ml-5">
+                    <div class="card lg mb-5" style="height: 150px; width: inherit;">
+                        <div class="card-header" style="height: 150px; width: inherit;">
+                            <div class="row">
+                                <div class="col text-center">
+                                    <i class="fa-solid fa-list fa-3x"></i>
+                                </div>
+                                <div class="col text-center">
+                                    <h3>04</h3>
+                                    <h4>Task</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body text-dark p-3 text-center ">
+                            <a class="" href="task.html" >
+                                <i class="fa-solid fa-list-check p-2"></i>
+                                Add details
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card lg mb-5" style="height: 150px; width: inherit;">
+                        <div class="card-header" style="height: 150px; width: inherit;">
+                            <div class="row">
+                                <div class="col text-center">
+                                    <i class="fa-solid fa-list fa-3x"></i>
+                                </div>
+                                <div class="col text-center">
+                                    <h3>04</h3>
+                                    <h4>Employees</h4>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body text-dark p-3 text-center ">
+                            <a class="" href="employee.html" >
+                                <i class="fa-solid fa-list-check p-2"></i>
+                                Add details
+                            </a>
+                        </div>
+                    </div>
+                    <div class="card lg mb-5" style="height: 150px; width: 250px;">
+                        <div class="card-header" style="height: 150px; width: 250px;">
+                            <div class="row">
+                                <div class="col text-center">
+                                    <i class="fa-solid fa-list fa-3x"></i>
+                                </div>
+                                <div class="col text-center">
+                                    <h3>04</h3>
+                                    <h4>Categories</h4>
+                                </div>   
+                            </div>
+                        </div>
+                        <div class="card-body text-dark p-3 text-center ">
+                            <a class="" href="categories.html" >
+                                <i class="fa-solid fa-list-check p-2"></i>
+                                Add details
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer -->
+        <div class="footer ">
+            <div class="container-expand-md">
+                <div class="card ">
+                    <div class="card-body bg-2 text-light text-center ">
+                        <h3 class="text-muted">Copyright &copy; by JSipders</h3>
+                        <h4 class="text-muted">Registered &reg; by JSipders</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- script -->
+        <script src="../MDB/js/jquery.js"></script>
+        <script src="../MDB/js/popper.js"></script>
+        <script src="../MDB/js/bootstrap.js"></script>
+        <script src="../MDB/js/mdb.js"></script>
+    </body>
+</html>

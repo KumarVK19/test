@@ -1,0 +1,21 @@
+.bg-1{
+    background: linear-gradient(45deg,rgb(255, 40, 154),blue);
+}
+.bg-2{
+    background: linear-gradient(45deg,black,grey);
+}
+.bg-clo1{
+    background: rgb(50, 199, 199);
+}
+.white{
+    background-color: rgb(90, 83, 83)!important;
+}
+.col1{
+    background: linear-gradient(45deg,#D3f5cf,#a8dbfa,#635ee2);
+}
+.bg-col3{
+    background: linear-gradient(44deg,skyblue,deeppink);
+}
+.bg-col2{
+    background: linear-gradient(30deg,grey,red);
+}
